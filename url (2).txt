@@ -1,0 +1,4 @@
+https://tryhackme.com/room/splunkexploringspl
+
+-------------------
+https://help.splunk.com/en/splunk-cloud-platform/search/spl2-search-reference/search-command/search-command-overview-and-syntax
